@@ -8,9 +8,9 @@
 
 | 환경 | 파일 | 실행 방법 |
 | --- | --- | --- |
-| Windows 10·11 x64 | [Windows ZIP](https://github.com/city-rat-0721/orbit-chat/releases/download/v1.4.0/Orbit-1.4.0-Windows-x64.zip) | 압축을 모두 풀고 폴더 안의 `Orbit.exe`를 실행합니다. DLL은 같은 폴더에 두세요. |
-| macOS 13 이상 · Apple Silicon 및 Intel | [Mac DMG](https://github.com/city-rat-0721/orbit-chat/releases/download/v1.4.0/Orbit-1.4.0-macOS-universal.dmg) | 디스크 이미지를 열어 Orbit을 응용 프로그램 폴더로 복사합니다. |
-| Android 8 이상 | [Android APK](https://github.com/city-rat-0721/orbit-chat/releases/download/v1.4.0/Orbit-1.4.0-Android.apk) | 최신 Android System WebView를 사용하세요. APK를 직접 받아 설치한 뒤 기존 계정으로 로그인합니다. |
+| Windows 10·11 x64 | [Windows 설치 파일](https://github.com/city-rat-0721/orbit-chat/releases/download/v1.5.0/Orbit-1.5.0-Windows-x64-Setup.exe) | `Setup.exe`로 끝나는 설치 파일을 실행하세요. |
+| macOS 13 이상 · Apple Silicon 및 Intel | [Mac DMG](https://github.com/city-rat-0721/orbit-chat/releases/download/v1.5.0/Orbit-1.5.0-macOS-universal.dmg) | 디스크 이미지를 열어 Orbit을 응용 프로그램 폴더로 복사합니다. |
+| Android 8 이상 | [Android APK](https://github.com/city-rat-0721/orbit-chat/releases/download/v1.5.0/Orbit-1.5.0-Android.apk) | 최신 Android System WebView를 사용하세요. APK를 직접 받아 설치한 뒤 기존 계정으로 로그인합니다. |
 | 모바일 및 브라우저 | [웹 앱](https://kimyh-edb52.web.app/) | 설치 없이 접속합니다. |
 
 Windows 앱은 [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/)을 사용합니다. 이번 빌드는 Windows 게시자 서명과 Apple Developer ID 서명·공증이 없어 실행이 제한될 수 있습니다. 이 경우 웹 앱을 이용하세요.
@@ -21,12 +21,21 @@ Windows 앱은 [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com
 - 기존 멤버는 이메일과 비밀번호로 로그인하세요. 처음 비밀번호를 설정하거나 잊어버렸다면 로그인 화면에서 설정 메일을 요청하세요.
 - 개인 기기에서는 **로그인 상태 유지**를 선택하세요. 공용 기기에서는 해제하고 사용 후 로그아웃하세요.
 
-## Orbit 1.4
+## Orbit 1.5.0
 
-### 목록과 순서
+### 워크스페이스 설정
 
-- **채널 관리 → 목록 만들기**에서 이름을 정하고 채널을 선택하세요. 빈 목록도 만들 수 있습니다. 목록 이름을 누르면 접히고, 옆의 더보기 버튼으로 이름과 포함할 채널을 바꾸거나 목록을 삭제할 수 있습니다. 목록을 지워도 채널과 대화는 유지됩니다.
-- 컴퓨터에서는 사이드바의 채널을 끌어 원하는 위치에 놓으세요. 휴대폰에서는 **채널 관리 → 목록 및 순서**에서 왼쪽 손잡이를 끌거나 화살표를 누르세요. 개인 목록과 순서는 같은 계정의 기기에 동기화됩니다. 채널 접근 권한에는 영향이 없습니다.
+- **채널 → 채널 만들기**에서 내 목록을 선택하거나 **＋ 새 목록 만들기**를 선택해 채널과 목록을 함께 만드세요. 기존 채널의 설정과 보관 상태도 채널 탭에서 관리합니다.
+- **목록·순서**에서 목록을 추가하거나 편집할 수 있습니다. 휴지통을 누르고 **목록만 삭제**를 선택하면 채널과 대화는 **기타 채널**에 남습니다. 목록과 순서는 개인별로 저장되고 같은 계정의 기기에 동기화됩니다.
+- 사이드바에서는 굵은 목록 이름 아래에 채널이 들여쓰기되어 표시됩니다. 컴퓨터에서는 채널을 끌어 옮기고, 휴대폰에서는 목록·순서 탭에서 손잡이나 화살표를 사용하세요.
+- **멤버** 탭에서 관리자가 초대 링크를 만들 수 있습니다. 프로필과 알림은 **내 설정**에서 관리하세요.
+
+### 자동 업데이트
+
+- 기존 설치형 앱 사용자는 기기마다 1.5.0을 한 번 설치하세요. 이후 새 화면과 채팅 기능은 서명 검증 후 다음 실행 때 적용됩니다. **워크스페이스 설정 → 업데이트**에서도 확인할 수 있습니다.
+- Mac은 Sparkle, Windows는 Velopack으로 앱 업데이트를 받습니다. Windows는 Setup.exe를 실행하세요. nupkg는 자동 업데이트용입니다.
+- Android는 새 앱 버전이 있으면 **APK 업데이트 설치**를 누르고 Android의 설치 확인을 진행하세요. 기기 설정에 따라 Orbit의 앱 설치 권한이 필요합니다.
+- 웹은 새로고침하면 새 버전이 열립니다.
 
 ### 메시지 작성
 
@@ -45,7 +54,7 @@ Windows 앱은 [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com
 - 관리자는 일반을 포함한 기본 채널 4개를 모두 삭제할 수 있습니다. 직접 만든 채널은 개설자도 삭제할 수 있습니다. **채널 설정 → 채널 삭제**에서 이름을 정확히 입력한 뒤 **영구 삭제**를 누르면 모든 멤버의 해당 채널 대화와 파일이 삭제됩니다. 복구할 수 없습니다.
 - 마지막 채널을 지워도 DM을 이용하거나 새 채널을 만들 수 있습니다. 같은 이름으로 다시 만들면 빈 대화로 시작합니다.
 - 메시지에 마우스를 올리거나 휴대폰의 더보기 메뉴를 눌러 답글, 반응, 복사, 내 메시지 수정·삭제를 사용하세요.
-- 채널 설정에서 이름과 설명을 바꾸고 비공개 채널의 멤버를 관리하세요. 보관한 채널은 채널 관리에서 복원할 수 있습니다.
+- 채널 설정에서 이름과 설명을 바꾸고 비공개 채널의 멤버를 관리하세요. 보관한 채널은 워크스페이스 설정의 채널 탭에서 복원할 수 있습니다.
 - 입력창에서 멘션, LaTeX 수식, 코드 블록, 논문 링크를 추가할 수 있습니다.
 - 내 설정에서 프로필과 알림을 조정하세요. 알림은 앱이나 탭이 열려 있을 때 작동합니다.
 
