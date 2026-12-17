@@ -8,9 +8,9 @@
 
 | 환경 | 파일 | 실행 방법 |
 | --- | --- | --- |
-| Windows 10·11 x64 | [Windows 설치 파일](https://github.com/city-rat-0721/orbit-chat/releases/download/v1.5.0/Orbit-1.5.0-Windows-x64-Setup.exe) | `Setup.exe`로 끝나는 설치 파일을 실행하세요. |
-| macOS 13 이상 · Apple Silicon 및 Intel | [Mac DMG](https://github.com/city-rat-0721/orbit-chat/releases/download/v1.5.0/Orbit-1.5.0-macOS-universal.dmg) | 디스크 이미지를 열어 Orbit을 응용 프로그램 폴더로 복사합니다. |
-| Android 8 이상 | [Android APK](https://github.com/city-rat-0721/orbit-chat/releases/download/v1.5.0/Orbit-1.5.0-Android.apk) | 최신 Android System WebView를 사용하세요. APK를 직접 받아 설치한 뒤 기존 계정으로 로그인합니다. |
+| Windows 10·11 x64 | [Windows 설치 파일](https://github.com/city-rat-0721/orbit-chat/releases/download/v1.6.0/Orbit-1.6.0-Windows-x64-Setup.exe) | `Setup.exe`로 끝나는 설치 파일을 실행하세요. |
+| macOS 13 이상 · Apple Silicon 및 Intel | [Mac DMG](https://github.com/city-rat-0721/orbit-chat/releases/download/v1.6.0/Orbit-1.6.0-macOS-universal.dmg) | 디스크 이미지를 열어 Orbit을 응용 프로그램 폴더로 복사합니다. |
+| Android 8 이상 | [Android APK](https://github.com/city-rat-0721/orbit-chat/releases/download/v1.6.0/Orbit-1.6.0-Android.apk) | 최신 Android System WebView를 사용하세요. APK를 직접 받아 설치한 뒤 기존 계정으로 로그인합니다. |
 | 모바일 및 브라우저 | [웹 앱](https://kimyh-edb52.web.app/) | 설치 없이 접속합니다. |
 
 Windows 앱은 [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/)을 사용합니다. 이번 빌드는 Windows 게시자 서명과 Apple Developer ID 서명·공증이 없어 실행이 제한될 수 있습니다. 이 경우 웹 앱을 이용하세요.
@@ -21,7 +21,7 @@ Windows 앱은 [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com
 - 기존 멤버는 이메일과 비밀번호로 로그인하세요. 처음 비밀번호를 설정하거나 잊어버렸다면 로그인 화면에서 설정 메일을 요청하세요.
 - 개인 기기에서는 **로그인 상태 유지**를 선택하세요. 공용 기기에서는 해제하고 사용 후 로그아웃하세요.
 
-## Orbit 1.5.0
+## Orbit 1.6.0
 
 ### 워크스페이스 설정
 
@@ -32,7 +32,7 @@ Windows 앱은 [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com
 
 ### 자동 업데이트
 
-- 기존 설치형 앱 사용자는 기기마다 1.5.0을 한 번 설치하세요. 이후 새 화면과 채팅 기능은 서명 검증 후 다음 실행 때 적용됩니다. **워크스페이스 설정 → 업데이트**에서도 확인할 수 있습니다.
+- 1.5.0부터 앱에서 업데이트를 확인할 수 있습니다. 이후 새 화면과 채팅 기능은 서명 검증 후 다음 실행 때 적용됩니다. **워크스페이스 설정 → 업데이트**에서도 확인할 수 있습니다.
 - Mac은 Sparkle, Windows는 Velopack으로 앱 업데이트를 받습니다. Windows는 Setup.exe를 실행하세요. nupkg는 자동 업데이트용입니다.
 - Android는 새 앱 버전이 있으면 **APK 업데이트 설치**를 누르고 Android의 설치 확인을 진행하세요. 기기 설정에 따라 Orbit의 앱 설치 권한이 필요합니다.
 - 웹은 새로고침하면 새 버전이 열립니다.
@@ -42,10 +42,16 @@ Windows 앱은 [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com
 - 줄 처음에 `-`와 공백을 입력하면 글머리 기호가 생깁니다. Enter로 다음 항목을 만들고 빈 항목에서 Enter로 목록을 끝냅니다. Tab과 Shift+Tab 또는 입력창의 들여쓰기·내어쓰기 버튼으로 깊이를 바꿀 수 있습니다. 전송 화살표로 작성 중인 목록을 바로 보낼 수도 있습니다.
 - 격자 모양 **표 만들기**에서 열과 행을 고르고 직접 입력하거나 스프레드시트의 셀을 붙여넣으세요. **표 삽입** 후 메시지를 보내면 표로 표시됩니다. 제목 포함 21행, 8열, 메시지 전체 4,000자까지 지원합니다.
 
-### 알림
+### Android 푸시 알림
 
-- 앱의 **알림 켜기**를 누르고 기기에서 허용하세요. **내 설정 → 시스템 알림 받기**에서 모든 새 메시지 또는 멘션·DM을 선택하고 저장하세요. **테스트 알림 보내기**로 확인할 수 있습니다.
-- 새 메시지 알림에 본문은 포함되지 않습니다. 현재 보고 있는 대화, 직접 보낸 메시지, 알림을 끈 채널은 제외합니다. 앱이 실행 중이고 연결되어 있을 때 작동합니다. 앱을 완전히 종료하면 알림이 오지 않으며, 절전이나 백그라운드 제한으로 지연될 수 있습니다.
+1. 1.5.0 사용자는 **워크스페이스 설정 → 업데이트 → APK 업데이트 설치**를 누르고 설치를 확인하세요. 1.6.0을 실행해 **로그인 상태 유지**로 로그인하고 Android의 알림 권한을 허용하세요.
+2. **워크스페이스 설정 → 내 설정**에서 **시스템 알림 받기**와 **잠금화면에 알림 표시**를 선택하고 저장하세요. 내 설정을 다시 열어 **연결됨** 표시를 확인하고 **백그라운드 푸시 테스트**로 확인할 수 있습니다.
+3. 모든 새 메시지 또는 멘션·DM을 선택할 수 있습니다. **채널 설정 → 이 기기의 채널 알림**에서 특정 채널만 모든 메시지, 멘션만, 끄기 중 하나로 바꿀 수 있습니다. 내 설정에서 전체 알림을 끄면 개별 채널 설정도 중지됩니다.
+4. 알림을 탭하면 채널이나 DM으로 이동합니다. 답글은 해당 스레드도 엽니다. 잠금화면에는 메시지 유형만 표시합니다. Android 기기 설정에서 잠금화면 알림을 허용해야 합니다.
+
+앱을 최근 목록에서 닫아도 Google Play 서비스를 통해 알림을 받을 수 있습니다. Android 설정에서 강제 종료했다면 앱을 다시 여세요. 기기 절전 설정이나 네트워크에 따라 지연될 수 있습니다. 발신자가 1.6.0 화면을 사용해야 푸시가 발송되므로 기존 웹 탭은 새로고침하고 앱은 업데이트 후 다시 실행하세요. Mac과 Windows 및 웹 알림은 실행 중일 때 작동합니다.
+
+푸시 발송을 위해 Orbit의 Cloudflare Worker가 Firebase 로그인과 메시지, 접근 권한 및 멘션을 확인합니다. 발송 서비스는 기기 식별자, 사용자 ID, 푸시 토큰, 알림 설정과 중복 방지용 해시를 저장합니다. 메시지 본문은 저장하거나 푸시 알림에 포함하지 않습니다.
 
 ## 기본 기능
 
@@ -56,6 +62,6 @@ Windows 앱은 [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com
 - 메시지에 마우스를 올리거나 휴대폰의 더보기 메뉴를 눌러 답글, 반응, 복사, 내 메시지 수정·삭제를 사용하세요.
 - 채널 설정에서 이름과 설명을 바꾸고 비공개 채널의 멤버를 관리하세요. 보관한 채널은 워크스페이스 설정의 채널 탭에서 복원할 수 있습니다.
 - 입력창에서 멘션, LaTeX 수식, 코드 블록, 논문 링크를 추가할 수 있습니다.
-- 내 설정에서 프로필과 알림을 조정하세요. 알림은 앱이나 탭이 열려 있을 때 작동합니다.
+- 내 설정에서 프로필과 알림을 조정하세요. Android는 앱을 닫아도 푸시 알림을 받을 수 있습니다.
 
 웹, Android, 데스크톱은 같은 계정과 대화를 사용하며 인터넷 연결이 필요합니다. 이 저장소는 다운로드용입니다. 공개 이슈에는 계정 정보나 비공개 대화를 올리지 마세요.
