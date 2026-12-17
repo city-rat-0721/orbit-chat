@@ -8,8 +8,8 @@
 
 | 환경 | 파일 | 실행 방법 |
 | --- | --- | --- |
-| Windows 10·11 x64 | [Windows ZIP](https://github.com/city-rat-0721/orbit-chat/releases/download/v1.1.0/Orbit-1.1.0-Windows-x64.zip) | 압축을 모두 풀고 폴더 안의 `Orbit.exe`를 실행합니다. DLL은 같은 폴더에 두세요. |
-| macOS 13 이상 · Apple Silicon 및 Intel | [Mac DMG](https://github.com/city-rat-0721/orbit-chat/releases/download/v1.1.0/Orbit-1.1.0-macOS-universal.dmg) | 디스크 이미지를 열어 Orbit을 응용 프로그램 폴더로 복사합니다. |
+| Windows 10·11 x64 | [Windows ZIP](https://github.com/city-rat-0721/orbit-chat/releases/download/v1.2.0/Orbit-1.2.0-Windows-x64.zip) | 압축을 모두 풀고 폴더 안의 `Orbit.exe`를 실행합니다. DLL은 같은 폴더에 두세요. |
+| macOS 13 이상 · Apple Silicon 및 Intel | [Mac DMG](https://github.com/city-rat-0721/orbit-chat/releases/download/v1.2.0/Orbit-1.2.0-macOS-universal.dmg) | 디스크 이미지를 열어 Orbit을 응용 프로그램 폴더로 복사합니다. |
 | 모바일 및 브라우저 | [웹 앱](https://kimyh-edb52.web.app/) | 설치 없이 접속합니다. |
 
 Windows 앱은 [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/)을 사용합니다. 이번 빌드는 Windows 게시자 서명과 Apple Developer ID 서명·공증이 없어 실행이 제한될 수 있습니다. 이 경우 웹 앱을 이용하세요.
@@ -20,7 +20,11 @@ Windows 앱은 [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com
 - 기존 멤버는 이메일과 비밀번호로 로그인하세요. 처음 비밀번호를 설정하거나 잊어버렸다면 로그인 화면에서 설정 메일을 요청하세요.
 - 개인 기기에서는 **로그인 상태 유지**를 선택하세요. 공용 기기에서는 해제하고 사용 후 로그아웃하세요.
 
-## Orbit 1.1
+## Orbit 1.2
+
+- 파일을 대화창에 끌어 놓거나 클립 버튼으로 선택하세요. 채널, 스레드, DM에서 파일당 최대 5MB, 한 번에 5개를 보낼 수 있습니다.
+- 내 메시지를 삭제하면 첨부파일과 함께 사라집니다. 원문에 달린 답글은 대화에 남습니다.
+- 개설자와 관리자는 채널 설정에서 이름을 확인하고 일반 채널을 제외한 채널을 영구 삭제할 수 있습니다. 채널의 대화와 파일도 함께 삭제됩니다.
 
 - 메시지에 마우스를 올리거나 휴대폰의 더보기 메뉴를 눌러 답글, 반응, 복사, 내 메시지 수정·삭제를 사용하세요.
 - 채널 설정에서 이름과 설명을 바꾸고 비공개 채널의 멤버를 관리하세요. 보관한 채널은 채널 관리에서 복원할 수 있습니다.
