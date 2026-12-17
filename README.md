@@ -8,9 +8,9 @@
 
 | 환경 | 파일 | 실행 방법 |
 | --- | --- | --- |
-| Windows 10·11 x64 | [Windows ZIP](https://github.com/city-rat-0721/orbit-chat/releases/download/v1.3.0/Orbit-1.3.0-Windows-x64.zip) | 압축을 모두 풀고 폴더 안의 `Orbit.exe`를 실행합니다. DLL은 같은 폴더에 두세요. |
-| macOS 13 이상 · Apple Silicon 및 Intel | [Mac DMG](https://github.com/city-rat-0721/orbit-chat/releases/download/v1.3.0/Orbit-1.3.0-macOS-universal.dmg) | 디스크 이미지를 열어 Orbit을 응용 프로그램 폴더로 복사합니다. |
-| Android 8 이상 | [Android APK](https://github.com/city-rat-0721/orbit-chat/releases/download/v1.3.0/Orbit-1.3.0-Android.apk) | 최신 Android System WebView를 사용하세요. APK를 직접 받아 설치한 뒤 기존 계정으로 로그인합니다. |
+| Windows 10·11 x64 | [Windows ZIP](https://github.com/city-rat-0721/orbit-chat/releases/download/v1.4.0/Orbit-1.4.0-Windows-x64.zip) | 압축을 모두 풀고 폴더 안의 `Orbit.exe`를 실행합니다. DLL은 같은 폴더에 두세요. |
+| macOS 13 이상 · Apple Silicon 및 Intel | [Mac DMG](https://github.com/city-rat-0721/orbit-chat/releases/download/v1.4.0/Orbit-1.4.0-macOS-universal.dmg) | 디스크 이미지를 열어 Orbit을 응용 프로그램 폴더로 복사합니다. |
+| Android 8 이상 | [Android APK](https://github.com/city-rat-0721/orbit-chat/releases/download/v1.4.0/Orbit-1.4.0-Android.apk) | 최신 Android System WebView를 사용하세요. APK를 직접 받아 설치한 뒤 기존 계정으로 로그인합니다. |
 | 모바일 및 브라우저 | [웹 앱](https://kimyh-edb52.web.app/) | 설치 없이 접속합니다. |
 
 Windows 앱은 [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/)을 사용합니다. 이번 빌드는 Windows 게시자 서명과 Apple Developer ID 서명·공증이 없어 실행이 제한될 수 있습니다. 이 경우 웹 앱을 이용하세요.
@@ -21,7 +21,24 @@ Windows 앱은 [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com
 - 기존 멤버는 이메일과 비밀번호로 로그인하세요. 처음 비밀번호를 설정하거나 잊어버렸다면 로그인 화면에서 설정 메일을 요청하세요.
 - 개인 기기에서는 **로그인 상태 유지**를 선택하세요. 공용 기기에서는 해제하고 사용 후 로그아웃하세요.
 
-## Orbit 1.3
+## Orbit 1.4
+
+### 목록과 순서
+
+- **채널 관리 → 목록 만들기**에서 이름을 정하고 채널을 선택하세요. 빈 목록도 만들 수 있습니다. 목록 이름을 누르면 접히고, 옆의 더보기 버튼으로 이름과 포함할 채널을 바꾸거나 목록을 삭제할 수 있습니다. 목록을 지워도 채널과 대화는 유지됩니다.
+- 컴퓨터에서는 사이드바의 채널을 끌어 원하는 위치에 놓으세요. 휴대폰에서는 **채널 관리 → 목록 및 순서**에서 왼쪽 손잡이를 끌거나 화살표를 누르세요. 개인 목록과 순서는 같은 계정의 기기에 동기화됩니다. 채널 접근 권한에는 영향이 없습니다.
+
+### 메시지 작성
+
+- 줄 처음에 `-`와 공백을 입력하면 글머리 기호가 생깁니다. Enter로 다음 항목을 만들고 빈 항목에서 Enter로 목록을 끝냅니다. Tab과 Shift+Tab 또는 입력창의 들여쓰기·내어쓰기 버튼으로 깊이를 바꿀 수 있습니다. 전송 화살표로 작성 중인 목록을 바로 보낼 수도 있습니다.
+- 격자 모양 **표 만들기**에서 열과 행을 고르고 직접 입력하거나 스프레드시트의 셀을 붙여넣으세요. **표 삽입** 후 메시지를 보내면 표로 표시됩니다. 제목 포함 21행, 8열, 메시지 전체 4,000자까지 지원합니다.
+
+### 알림
+
+- 앱의 **알림 켜기**를 누르고 기기에서 허용하세요. **내 설정 → 시스템 알림 받기**에서 모든 새 메시지 또는 멘션·DM을 선택하고 저장하세요. **테스트 알림 보내기**로 확인할 수 있습니다.
+- 새 메시지 알림에 본문은 포함되지 않습니다. 현재 보고 있는 대화, 직접 보낸 메시지, 알림을 끈 채널은 제외합니다. 앱이 실행 중이고 연결되어 있을 때 작동합니다. 앱을 완전히 종료하면 알림이 오지 않으며, 절전이나 백그라운드 제한으로 지연될 수 있습니다.
+
+## 기본 기능
 
 - 파일을 대화창에 끌어 놓거나 클립 버튼으로 선택하세요. 채널, 스레드, DM에서 파일당 최대 5MB, 한 번에 5개를 보낼 수 있습니다.
 - 내 메시지를 삭제하면 첨부파일과 함께 사라집니다. 원문에 달린 답글은 대화에 남습니다.
