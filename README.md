@@ -8,16 +8,23 @@
 
 | 환경 | 파일 | 실행 방법 |
 | --- | --- | --- |
-| Windows 10·11 x64 | [Windows 설치 파일](https://github.com/city-rat-0721/orbit-chat/releases/download/v1.6.2/Orbit-1.6.2-Windows-x64-Setup.exe) | `Setup.exe`로 끝나는 설치 파일을 실행하세요. |
-| macOS 13 이상 · Apple Silicon 및 Intel | [Mac DMG](https://github.com/city-rat-0721/orbit-chat/releases/download/v1.6.2/Orbit-1.6.2-macOS-universal.dmg) | 디스크 이미지를 열어 Orbit을 응용 프로그램 폴더로 복사합니다. |
-| Android 8 이상 | [Android APK](https://github.com/city-rat-0721/orbit-chat/releases/download/v1.6.2/Orbit-1.6.2-Android.apk) | 최신 Android System WebView를 사용하세요. APK를 직접 받아 설치한 뒤 기존 계정으로 로그인합니다. |
+| Windows 10·11 x64 | [Windows 설치 파일](https://github.com/city-rat-0721/orbit-chat/releases/download/v1.6.6/Orbit-1.6.6-Windows-x64-Setup.exe) | `Setup.exe`로 끝나는 설치 파일을 실행하세요. |
+| macOS 13 이상 · Apple Silicon 및 Intel | [Mac DMG](https://github.com/city-rat-0721/orbit-chat/releases/download/v1.6.6/Orbit-1.6.6-macOS-universal.dmg) | 디스크 이미지를 열어 Orbit을 응용 프로그램 폴더로 복사합니다. |
+| Android 8 이상 | [Android APK](https://github.com/city-rat-0721/orbit-chat/releases/download/v1.6.6/Orbit-1.6.6-Android.apk) | 최신 Android System WebView를 사용하세요. APK를 직접 받아 설치한 뒤 기존 계정으로 로그인합니다. |
 | 모바일 및 브라우저 | [웹 앱](https://kimyh-edb52.web.app/) | 설치 없이 접속합니다. |
 
 Windows 앱은 [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/)을 사용합니다. 이번 빌드는 Windows 게시자 서명과 Apple Developer ID 서명·공증이 없어 실행이 제한될 수 있습니다. 이 경우 웹 앱을 이용하세요.
 
+## Orbit 1.6.6
+
+- **초대받은 이메일로 가입**을 누르고 메일 인증을 마치면 자동으로 가입됩니다. 이미 인증했다면 같은 이메일과 비밀번호로 로그인하세요. 초대는 7일간 유효하며 한 번만 사용할 수 있습니다.
+- 관리자가 **워크스페이스 설정 → 목록·순서**에서 만드는 목록은 기본으로 팀에 공유됩니다. 기존 개인 목록은 **목록 편집 → 공개 범위 → 팀 공유 · 관리자 편집**에서 전환할 수 있습니다. 팀 공유 목록에는 공개 채널만 넣을 수 있고, 각자 접고 펼 수 있습니다.
+- 메시지와 답글에서 `1.` 또는 `1)` 뒤에 공백을 입력하세요. Enter로 다음 번호가 이어지고, 빈 항목에서 Enter를 누르면 목록이 끝납니다. Tab과 Shift+Tab으로 들여쓰기를 조절합니다.
+- Windows 앱에서 **워크스페이스 설정 → 내 설정 → 시스템 알림 받기**를 켜고 저장하세요. **테스트 알림 보내기**로 확인할 수 있습니다. 배너가 보이지 않으면 **Windows 알림 설정 열기**에서 Orbit의 배너와 알림 센터, 방해 금지 설정을 확인하세요. 알림을 받으려면 앱을 실행해 두세요.
+
 ## 워크스페이스 참여
 
-- 새 멤버는 관리자가 만든 초대 링크를 열고 초대받은 이메일을 인증한 뒤 가입을 완료하세요. 링크는 발급일부터 7일간 한 번만 사용할 수 있습니다.
+- 관리자가 **워크스페이스 설정 → 멤버**에 이메일을 등록하면 7일 안에 해당 주소를 인증해 가입할 수 있습니다. 초대 메일은 자동 발송되지 않습니다.
 - 기존 멤버는 이메일과 비밀번호로 로그인하세요. 처음 비밀번호를 설정하거나 잊어버렸다면 로그인 화면에서 설정 메일을 요청하세요.
 - 개인 기기에서는 **로그인 상태 유지**를 선택하세요. 공용 기기에서는 해제하고 사용 후 로그아웃하세요.
 
@@ -45,8 +52,8 @@ Windows 앱은 [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com
 
 ### 워크스페이스 설정
 
-- **채널 → 채널 만들기**에서 내 목록을 선택하거나 **＋ 새 목록 만들기**를 선택해 채널과 목록을 함께 만드세요. 기존 채널의 설정과 보관 상태도 채널 탭에서 관리합니다.
-- **목록·순서**에서 목록을 추가하거나 편집할 수 있습니다. 휴지통을 누르고 **목록만 삭제**를 선택하면 채널과 대화는 **기타 채널**에 남습니다. 목록과 순서는 개인별로 저장되고 같은 계정의 기기에 동기화됩니다.
+- **채널 → 채널 만들기**에서 기존 목록이나 새 목록을 선택하세요. 관리자는 팀 공유 목록에 공개 채널을 바로 추가할 수 있습니다.
+- **목록·순서**에서 기존 개인 목록을 편집할 수 있습니다. 개인 목록은 공유로 전환하기 전까지 본인에게만 보입니다. 목록을 삭제해도 채널과 대화는 남습니다.
 - 사이드바에서는 굵은 목록 이름 아래에 채널이 들여쓰기되어 표시됩니다. 컴퓨터에서는 채널을 끌어 옮기고, 휴대폰에서는 목록·순서 탭에서 손잡이나 화살표를 사용하세요.
 - **멤버** 탭에서 관리자가 초대 링크를 만들 수 있습니다. 프로필과 알림은 **내 설정**에서 관리하세요.
 
