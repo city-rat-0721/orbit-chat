@@ -8,9 +8,9 @@
 
 | 환경 | 파일 | 실행 방법 |
 | --- | --- | --- |
-| Windows 10·11 x64 | [Windows 설치 파일](https://github.com/city-rat-0721/orbit-chat/releases/download/v1.6.0/Orbit-1.6.0-Windows-x64-Setup.exe) | `Setup.exe`로 끝나는 설치 파일을 실행하세요. |
-| macOS 13 이상 · Apple Silicon 및 Intel | [Mac DMG](https://github.com/city-rat-0721/orbit-chat/releases/download/v1.6.0/Orbit-1.6.0-macOS-universal.dmg) | 디스크 이미지를 열어 Orbit을 응용 프로그램 폴더로 복사합니다. |
-| Android 8 이상 | [Android APK](https://github.com/city-rat-0721/orbit-chat/releases/download/v1.6.0/Orbit-1.6.0-Android.apk) | 최신 Android System WebView를 사용하세요. APK를 직접 받아 설치한 뒤 기존 계정으로 로그인합니다. |
+| Windows 10·11 x64 | [Windows 설치 파일](https://github.com/city-rat-0721/orbit-chat/releases/download/v1.6.1/Orbit-1.6.1-Windows-x64-Setup.exe) | `Setup.exe`로 끝나는 설치 파일을 실행하세요. |
+| macOS 13 이상 · Apple Silicon 및 Intel | [Mac DMG](https://github.com/city-rat-0721/orbit-chat/releases/download/v1.6.1/Orbit-1.6.1-macOS-universal.dmg) | 디스크 이미지를 열어 Orbit을 응용 프로그램 폴더로 복사합니다. |
+| Android 8 이상 | [Android APK](https://github.com/city-rat-0721/orbit-chat/releases/download/v1.6.1/Orbit-1.6.1-Android.apk) | 최신 Android System WebView를 사용하세요. APK를 직접 받아 설치한 뒤 기존 계정으로 로그인합니다. |
 | 모바일 및 브라우저 | [웹 앱](https://kimyh-edb52.web.app/) | 설치 없이 접속합니다. |
 
 Windows 앱은 [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/)을 사용합니다. 이번 빌드는 Windows 게시자 서명과 Apple Developer ID 서명·공증이 없어 실행이 제한될 수 있습니다. 이 경우 웹 앱을 이용하세요.
@@ -20,6 +20,13 @@ Windows 앱은 [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com
 - 새 멤버는 관리자가 만든 초대 링크를 열고 초대받은 이메일을 인증한 뒤 가입을 완료하세요. 링크는 발급일부터 7일간 한 번만 사용할 수 있습니다.
 - 기존 멤버는 이메일과 비밀번호로 로그인하세요. 처음 비밀번호를 설정하거나 잊어버렸다면 로그인 화면에서 설정 메일을 요청하세요.
 - 개인 기기에서는 **로그인 상태 유지**를 선택하세요. 공용 기기에서는 해제하고 사용 후 로그아웃하세요.
+
+## Orbit 1.6.1
+
+- Mac과 Windows에서 PDF 첨부파일 이름을 누르면 대화 안에서 페이지를 넘기고 확대할 수 있습니다. 원본은 **원본 저장**이나 첨부파일 오른쪽 다운로드 버튼으로 저장하세요.
+- DOCX, HWPX, XLSX, PPTX는 글자와 표 중심으로 표시합니다. TXT, MD, CSV도 지원합니다. 그림과 원래 서식은 원본에서 확인하세요.
+- 데스크톱 앱 1.6.1에서 채팅의 HTTP·HTTPS·www 링크를 누르면 Chrome을 우선 사용합니다. Chrome이 없으면 기본 브라우저로 열립니다. 웹에서는 새 탭이나 창이 열립니다.
+- 기존 사용자는 **워크스페이스 설정 → 업데이트**에서 앱을 업데이트하세요.
 
 ## Orbit 1.6.0
 
@@ -49,7 +56,7 @@ Windows 앱은 [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com
 3. 모든 새 메시지 또는 멘션·DM을 선택할 수 있습니다. **채널 설정 → 이 기기의 채널 알림**에서 특정 채널만 모든 메시지, 멘션만, 끄기 중 하나로 바꿀 수 있습니다. 내 설정에서 전체 알림을 끄면 개별 채널 설정도 중지됩니다.
 4. 알림을 탭하면 채널이나 DM으로 이동합니다. 답글은 해당 스레드도 엽니다. 잠금화면에는 메시지 유형만 표시합니다. Android 기기 설정에서 잠금화면 알림을 허용해야 합니다.
 
-앱을 최근 목록에서 닫아도 Google Play 서비스를 통해 알림을 받을 수 있습니다. Android 설정에서 강제 종료했다면 앱을 다시 여세요. 기기 절전 설정이나 네트워크에 따라 지연될 수 있습니다. 발신자가 1.6.0 화면을 사용해야 푸시가 발송되므로 기존 웹 탭은 새로고침하고 앱은 업데이트 후 다시 실행하세요. Mac과 Windows 및 웹 알림은 실행 중일 때 작동합니다.
+앱을 최근 목록에서 닫아도 Google Play 서비스를 통해 알림을 받을 수 있습니다. Android 설정에서 강제 종료했다면 앱을 다시 여세요. 기기 절전 설정이나 네트워크에 따라 지연될 수 있습니다. 발신자가 1.6.0 이상 화면을 사용해야 푸시가 발송되므로 기존 웹 탭은 새로고침하고 앱은 업데이트 후 다시 실행하세요. Mac과 Windows 및 웹 알림은 실행 중일 때 작동합니다.
 
 푸시 발송을 위해 Orbit의 Cloudflare Worker가 Firebase 로그인과 메시지, 접근 권한 및 멘션을 확인합니다. 발송 서비스는 기기 식별자, 사용자 ID, 푸시 토큰, 알림 설정과 중복 방지용 해시를 저장합니다. 메시지 본문은 저장하거나 푸시 알림에 포함하지 않습니다.
 
