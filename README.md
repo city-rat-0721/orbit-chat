@@ -8,9 +8,9 @@
 
 | 환경 | 파일 | 실행 방법 |
 | --- | --- | --- |
-| Windows 10·11 x64 | [Windows 설치 파일](https://github.com/city-rat-0721/orbit-chat/releases/download/v1.6.1/Orbit-1.6.1-Windows-x64-Setup.exe) | `Setup.exe`로 끝나는 설치 파일을 실행하세요. |
-| macOS 13 이상 · Apple Silicon 및 Intel | [Mac DMG](https://github.com/city-rat-0721/orbit-chat/releases/download/v1.6.1/Orbit-1.6.1-macOS-universal.dmg) | 디스크 이미지를 열어 Orbit을 응용 프로그램 폴더로 복사합니다. |
-| Android 8 이상 | [Android APK](https://github.com/city-rat-0721/orbit-chat/releases/download/v1.6.1/Orbit-1.6.1-Android.apk) | 최신 Android System WebView를 사용하세요. APK를 직접 받아 설치한 뒤 기존 계정으로 로그인합니다. |
+| Windows 10·11 x64 | [Windows 설치 파일](https://github.com/city-rat-0721/orbit-chat/releases/download/v1.6.2/Orbit-1.6.2-Windows-x64-Setup.exe) | `Setup.exe`로 끝나는 설치 파일을 실행하세요. |
+| macOS 13 이상 · Apple Silicon 및 Intel | [Mac DMG](https://github.com/city-rat-0721/orbit-chat/releases/download/v1.6.2/Orbit-1.6.2-macOS-universal.dmg) | 디스크 이미지를 열어 Orbit을 응용 프로그램 폴더로 복사합니다. |
+| Android 8 이상 | [Android APK](https://github.com/city-rat-0721/orbit-chat/releases/download/v1.6.2/Orbit-1.6.2-Android.apk) | 최신 Android System WebView를 사용하세요. APK를 직접 받아 설치한 뒤 기존 계정으로 로그인합니다. |
 | 모바일 및 브라우저 | [웹 앱](https://kimyh-edb52.web.app/) | 설치 없이 접속합니다. |
 
 Windows 앱은 [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/)을 사용합니다. 이번 빌드는 Windows 게시자 서명과 Apple Developer ID 서명·공증이 없어 실행이 제한될 수 있습니다. 이 경우 웹 앱을 이용하세요.
@@ -20,6 +20,12 @@ Windows 앱은 [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com
 - 새 멤버는 관리자가 만든 초대 링크를 열고 초대받은 이메일을 인증한 뒤 가입을 완료하세요. 링크는 발급일부터 7일간 한 번만 사용할 수 있습니다.
 - 기존 멤버는 이메일과 비밀번호로 로그인하세요. 처음 비밀번호를 설정하거나 잊어버렸다면 로그인 화면에서 설정 메일을 요청하세요.
 - 개인 기기에서는 **로그인 상태 유지**를 선택하세요. 공용 기기에서는 해제하고 사용 후 로그아웃하세요.
+
+## Orbit 1.6.2
+
+- Windows에서 제목줄과 사이드바의 색을 맞추고 중복 로고를 정리했습니다. 창 버튼은 Windows 기본 동작을 유지합니다. 고대비 모드나 일부 Windows 버전에서는 시스템 색상이 적용됩니다.
+- Windows 앱은 시작할 때 새 버전을 확인합니다. 다운로드를 마친 뒤 앱을 종료하면 업데이트가 적용됩니다. 바로 설치하려면 **워크스페이스 설정 → 업데이트 → 업데이트 준비 및 설치**를 누르세요.
+- Mac은 앱에서 자동으로 업데이트를 확인합니다. Android에서는 **APK 업데이트 설치**를 누른 뒤 기기에서 설치를 승인하세요. 웹은 새로고침하면 됩니다.
 
 ## Orbit 1.6.1
 
